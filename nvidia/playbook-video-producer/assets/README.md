@@ -1,6 +1,6 @@
 # Video Producer playbook assets
 
-Follow the [Video Producer playbook](../overview.md) for prerequisites, setup,
+Follow the [Video Producer playbook](../README.md) for prerequisites, setup,
 footage preparation, Golden Gate Bridge search, reframing, and export.
 This workflow requires Windows ARM64 and **128 GB unified memory**.
 
