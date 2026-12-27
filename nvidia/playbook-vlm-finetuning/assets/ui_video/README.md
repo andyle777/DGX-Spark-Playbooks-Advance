@@ -29,7 +29,7 @@ A typical workflow for a video fine-tuning includes the following:
 ### 1.1 Data Source
 Identify a video data source for structured analysis. The examples use short dashcam clips.
 
-The notebook can read the public Nexar training split directly. Follow Step 6.1 in the [playbook instructions](../../instructions.md) to request access and download it to the location the notebook detects automatically. This mode trains on the combined collision-or-near-miss label and scene, with unavailable fields represented as `null`. The preparation steps below apply to your own dense-caption dataset.
+The notebook can read the public Nexar training split directly. Follow Step 6.1 in the playbook instructions to request access and download it to the location the notebook detects automatically. This mode trains on the combined collision-or-near-miss label and scene, with unavailable fields represented as `null`. The preparation steps below apply to your own dense-caption dataset.
 
 ### 1.2 Caption Schema
 Based on the structured metadata that you would like to analyze from your video dataset, come up with a caption schema that can concisely capture your requirements. In our case, we have used the following schema.
