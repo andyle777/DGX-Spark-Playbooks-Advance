@@ -1,6 +1,6 @@
 # Hermes tool interface
 
-Use [Hermes Desktop](../../overview.md) for the playbook workflow.
+Use [Hermes Desktop](../../README.md) for the playbook workflow.
 
 `mcp_server.py` exposes the tool schemas and dispatch functions from
 `agent_core.py` to Hermes over stdio. Hermes handles the conversation; this
