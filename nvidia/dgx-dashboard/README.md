@@ -72,11 +72,11 @@ If you have NVIDIA Sync installed on your local machine:
 4. Click "DGX Dashboard" to launch the dashboard
 5. The dashboard will open in your default web browser at `http://localhost:11000` using an automatic SSH tunnel
 
-Don't have NVIDIA Sync? [Install it here](/spark/connect-to-your-spark/sync)
+Don't have NVIDIA Sync? [Install it here](https://build.nvidia.com/spark/connect-to-your-spark/sync)
 
 **Option C: Manual SSH tunnels**
 
-For manual remote access without NVIDIA Sync you must first [manually configure an SSH tunnel](/spark/connect-to-your-spark/manual-ssh).
+For manual remote access without NVIDIA Sync you must first [manually configure an SSH tunnel](https://build.nvidia.com/spark/connect-to-your-spark/manual-ssh).
 
 You must open a tunnel for the Dashboard server (port 11000) and for JupyterLab if you want to access it remotely. Each user account will have a different assigned port number for JupyterLab.
 
