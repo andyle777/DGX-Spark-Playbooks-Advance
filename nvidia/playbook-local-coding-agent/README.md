@@ -167,7 +167,7 @@ Verify the installation:
 claude --version
 ```
 
-Expected output should show a version string such as `claude 0.x.x`. If you see `claude: command not found`, ensure the install script added the CLI to your PATH (for example, restart the terminal or source your shell profile); see [Troubleshooting](troubleshooting.md).
+Expected output should show a version string such as `claude 0.x.x`. If you see `claude: command not found`, ensure the install script added the CLI to your PATH (for example, restart the terminal or source your shell profile); see Troubleshooting.
 
 ## Step 6. Configure context length (optional)
 
