@@ -107,7 +107,7 @@ General-purpose utilities for data processing and portfolio calculations.
 
 ## Installation
 
-For installation instructions and prerequisites, please refer to the [main README](../README.md).
+For installation instructions and prerequisites, please refer to the [main README](../../../README.md).
 
 ## Quick Start
 
@@ -209,5 +209,5 @@ results = rebalancer.rebalance()
 
 ## References
 
-For detailed API documentation and advanced usage examples, refer to the jupyter notebooks in the [`notebooks/`](../notebooks/) directory.
+For detailed API documentation and advanced usage examples, refer to the jupyter notebook [`cvar_basic.ipynb`](../../cvar_basic.ipynb).
 
