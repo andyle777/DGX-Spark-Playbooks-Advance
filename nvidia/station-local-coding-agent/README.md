@@ -153,7 +153,7 @@ curl -fsSL https://claude.ai/install.sh | bash
 claude --version
 ```
 
-**Expected output** (example): A version string such as `claude 0.x.x` or similar. If you see `claude: command not found`, ensure the install script added the CLI to your PATH (e.g. restart the terminal or source your shell profile); see [Troubleshooting](troubleshooting.md).
+**Expected output** (example): A version string such as `claude 0.x.x` or similar. If you see `claude: command not found`, ensure the install script added the CLI to your PATH (e.g. restart the terminal or source your shell profile); see Troubleshooting.
 
 ## Step 6. Increase context length (optional)
 
