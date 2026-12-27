@@ -127,7 +127,7 @@ key moments" means two different things depending on your footage:
   Y`) and calls `find_all_to_timeline` on the single resolved clip.
 - **`find_all_across_bin`** — many separate clips in the open bin (a whole shoot, a library), same
   query searched across every prepped one, matches laid onto one combined timeline.
-  This is the [playbook walkthrough](../../overview.md)'s Golden Gate Bridge search. Triggered by
+  This is the [playbook walkthrough](../../README.md)'s Golden Gate Bridge search. Triggered by
   different phrasing — "search the whole bin for X" / "across these videos, find X" — a different
   router (`_find_bin_intent`) catches that pattern specifically, *because devstral was observed
   silently searching only one clip when the user actually meant the whole bin* (reproduced live,
