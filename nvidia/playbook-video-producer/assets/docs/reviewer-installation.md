@@ -3,7 +3,7 @@
 This is the Windows ARM64 path for an RTX Spark laptop with 128 GB of unified
 memory. In this bundle, application commands run from
 `nvidia/playbook-video-producer/assets/`; references below to the repository root
-mean that application directory. Follow the [playbook](../../overview.md) for the
+mean that application directory. Follow the [playbook](../../README.md) for the
 end-to-end walkthrough. Clean-device installation and live workflow validation
 remain release gates.
 
@@ -58,7 +58,7 @@ If Resolve Studio is already installed, confirm its license and setting below.
    model. Then close Hermes completely and relaunch it (a large model server can take a minute or two to
    exit; `Get-Process llama-server` shows whether it is gone). The installer never changes your default
    model itself.
-3. Acquire the playbooks repository as described in [Step 3 of the playbook](../../overview.md#step-3-add-the-setup-instructions-to-hermes), then run from `nvidia/playbook-video-producer/assets/`:
+3. Acquire the playbooks repository as described in [Step 3 of the playbook](../../README.md#step-3-add-the-setup-instructions-to-hermes), then run from `nvidia/playbook-video-producer/assets/`:
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\deploy\add-to-hermes.ps1
@@ -308,7 +308,7 @@ only 14 days. Record the exact archive and checksum, not the website revision.
 
 ## Workflow validation
 
-Follow the [playbook walkthrough](../../overview.md#step-6-import-the-samples)
+Follow the [playbook walkthrough](../../README.md#step-6-import-the-samples)
 for SFArchive preparation, whole-bin Golden Gate Bridge search, five reframed
 timelines, and five completed exports. The playbook requires 128 GB unified memory.
 Keep Hermes Desktop open during preparation: a one-shot CLI session can terminate
@@ -575,7 +575,7 @@ Setup verifies both catalogs through public Hermes before publishing the profile
 failure leaves the previous profile configuration in place. Reopen a new Video
 Producer session afterward. The report is `data/setup/agent-connection.json`.
 
-Use Video Producer's existing compound tools for the [playbook workflows](../../overview.md). The
+Use Video Producer's existing compound tools for the [playbook workflows](../../README.md). The
 vendor Resolve MCP tools support direct scripting and API discovery; discover
 their exact live names before calling them. Catalog verification does not replace
 the project-name bridge check or the live editing/export test.
