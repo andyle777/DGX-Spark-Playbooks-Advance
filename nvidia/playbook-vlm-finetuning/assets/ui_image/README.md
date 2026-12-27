@@ -216,4 +216,4 @@ ui_image/
 
 ## Troubleshooting
 
-If the model fails to load because of memory pressure, follow the [cleanup steps for the playbook’s inference servers](../../troubleshooting.md) before switching workflows.
+If the model fails to load because of memory pressure, follow the cleanup steps for the playbook’s inference servers before switching workflows.
