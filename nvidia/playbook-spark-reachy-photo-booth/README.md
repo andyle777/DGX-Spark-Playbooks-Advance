@@ -20,7 +20,6 @@
 
 ## Basic idea
 
-![Teaser](assets/teaser.jpg)
 
 This playbook deploys an interactive, event-driven photo booth that pairs a **Reachy Mini** robot with your **hardware platform** for a local multimodal AI experience. The system showcases:
 
@@ -33,7 +32,6 @@ This playbook deploys an interactive, event-driven photo booth that pairs a **Re
 
 The demo is based on several services that communicate through a message bus.
 
-![Architecture diagram](assets/architecture-diagram.png)
 
 ## What you'll accomplish
 
@@ -81,9 +79,9 @@ Use the matrix below to confirm your hardware platform, recommended default loca
 
 Application source, Compose files, and service configuration live in the [Reachy Photo Booth repository](https://github.com/NVIDIA/spark-reachy-photo-booth). Local playbook assets:
 
-- `assets/teaser.jpg` — Teaser image shown above
-- `assets/architecture-diagram.png` — Architecture diagram shown above
-- `assets/setup.jpg` — Hardware setup reference used in Instructions
+- `assets/teaser.jpg` — Teaser image (referenced upstream; not present in this repository)
+- `assets/architecture-diagram.png` — Architecture diagram (referenced upstream; not present in this repository)
+- `assets/setup.jpg` — Hardware setup reference (referenced upstream; not present in this repository)
 
 ## Time & risk
 
@@ -159,7 +157,6 @@ Run the following command so the Reachy Mini speaker can reach maximum volume:
 ./robot-controller-service/scripts/speaker_setup.sh
 ```
 
-![Setup](assets/setup.jpg)
 
 ## Step 4. Start the stack
 
