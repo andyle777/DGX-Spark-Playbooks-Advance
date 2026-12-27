@@ -20,7 +20,6 @@
 
 ## Basic idea
 
-![Teaser](assets/teaser.jpg)
 
 Spark & Reachy Photo Booth is an interactive and event-driven photo booth demo that combines the **DGX Spark™** with the **Reachy Mini** robot to create an engaging multimodal AI experience. The system showcases:
 
@@ -33,7 +32,6 @@ Spark & Reachy Photo Booth is an interactive and event-driven photo booth demo t
 
 The demo is based on several services that communicate through a message bus.
 
-![Architecture diagram](assets/architecture-diagram.png)
 
 See also the walk-through video for this playbook: [Video](https://www.youtube.com/watch?v=6f1x8ReGLjc)
 
@@ -152,7 +150,6 @@ Run the following command to make sure the Reachy speaker can reach the maximum 
 ./robot-controller-service/scripts/speaker_setup.sh
 ```
 
-![Setup](assets/setup.jpg)
 
 ## Step 4. Start the stack
 
@@ -251,13 +248,13 @@ Each service has its own README with details on customization, environment varia
 | [tracker-service](https://github.com/NVIDIA/spark-reachy-photo-booth/tree/main/tracker-service/README.md) | Person detection and tracking |
 | [ui-server-service](https://github.com/NVIDIA/spark-reachy-photo-booth/tree/main/ui-server-service/README.md) | Backend for the web UI |
 
-For detailed guidance on customizing service configurations, extending the demo with new tools, or creating your own services, refer to the [Development](development) tab.
+For detailed guidance on customizing service configurations, extending the demo with new tools, or creating your own services, refer to the [Development](#development) tab.
 
 ## Development
 
 ## Development
 
-This section provides comprehensive instructions for customizing and developing upon the Reachy Photo Booth application. If you're looking to deploy and run the application as-is, refer to the [Instructions](instructions) tab instead — this Development guide is specifically for those who need to make modifications to the application.
+This section provides comprehensive instructions for customizing and developing upon the Reachy Photo Booth application. If you're looking to deploy and run the application as-is, refer to the [Instructions](#instructions) tab instead — this Development guide is specifically for those who need to make modifications to the application.
 
 ## Step 1. System dependencies
 
@@ -299,7 +296,7 @@ Each service has configurable parameters including system prompts, audio devices
 - [text-to-speech-service](https://github.com/NVIDIA/spark-reachy-photo-booth/tree/main/text-to-speech-service/README.md) - Adjust voice synthesis parameters
 - [agent-service](https://github.com/NVIDIA/spark-reachy-photo-booth/tree/main/agent-service/README.md) - Customize LLM system prompts, agent behavior, and decision logic
 
-See the [instructions](instructions) for a complete list of all services and their READMEs.
+See the [instructions](#instructions) for a complete list of all services and their READMEs.
 
 ### Extend the demo with new tools
 
