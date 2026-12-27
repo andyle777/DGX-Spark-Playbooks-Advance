@@ -142,7 +142,7 @@ cd /vlm_finetuning
 > [!NOTE]
 > The same Docker container and launch commands work for both image and video VLM recipes. The image includes dependencies such as FFmpeg, Decord, and libraries used by both workflows.
 
-Choose **Option A** (image) or **Option B** (video) below. Before switching workflows, stop Streamlit or Jupyter and any remaining playbook inference servers as described in [Troubleshooting](troubleshooting.md).
+Choose **Option A** (image) or **Option B** (video) below. Before switching workflows, stop Streamlit or Jupyter and any remaining playbook inference servers as described in Troubleshooting.
 
 ## Step 5. [Option A] Image VLM fine-tuning (wildfire detection)
 
