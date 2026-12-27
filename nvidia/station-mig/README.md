@@ -47,7 +47,7 @@ You will have MIG enabled and configured on your DGX Station B300 GPUs and know 
 
 **Software:**
 
-- NVIDIA driver and `nvidia-smi` installed and working: `nvidia-smi`. Use a driver version that supports MIG on B300 (see [Troubleshooting](troubleshooting.md) for version guidance; if `nvidia-smi -mig 1` reports "MIG mode not supported" or similar, the driver may be too old).
+- NVIDIA driver and `nvidia-smi` installed and working: `nvidia-smi`. Use a driver version that supports MIG on B300 (see Troubleshooting for version guidance; if `nvidia-smi -mig 1` reports "MIG mode not supported" or similar, the driver may be too old).
 - Root or sudo access to run `nvidia-smi -mig 1`, `-mig 0`, and `nvidia-smi mig -cgi ... -C`
 - For containers/K8s: nvidia-container-toolkit and MIG support as described in the [MIG User Guide](https://docs.nvidia.com/datacenter/tesla/mig-user-guide/)
 
@@ -70,7 +70,7 @@ This playbook does not use repository assets; all steps use `nvidia-smi` and MIG
 
 ## Step 1. Prerequisites and verify B300 GPUs
 
-Ensure your DGX Station has B300 GPUs (GB300 Ultra), a supported NVIDIA driver (see [Troubleshooting](troubleshooting.md) for driver requirements), and that `nvidia-smi` is available. You need root or sudo to enable MIG and create instances.
+Ensure your DGX Station has B300 GPUs (GB300 Ultra), a supported NVIDIA driver (see Troubleshooting for driver requirements), and that `nvidia-smi` is available. You need root or sudo to enable MIG and create instances.
 
 **Before enabling MIG:** All GPU processes must be stopped. Desktop environments (e.g. GNOME, Xwayland), NVIDIA services (e.g. nvsm_core, nvidia-pe, nv-hostengine), or workloads like vLLM can hold the GPU and cause "In use by another client" when you run MIG commands. Check what is using the GPUs:
 
@@ -260,7 +260,7 @@ nvidia-smi -q | grep -A2 "MIG Mode"
 
 Expected output should show `Current: Disabled` for each GPU.
 
-On DGX/HGX B200/B300, ensure **Fabric Manager** is running after disabling MIG so NVLinks and NVSwitch fabric are re-initialized (see [Troubleshooting](troubleshooting.md)).
+On DGX/HGX B200/B300, ensure **Fabric Manager** is running after disabling MIG so NVLinks and NVSwitch fabric are re-initialized (see Troubleshooting).
 
 ## Troubleshooting
 
