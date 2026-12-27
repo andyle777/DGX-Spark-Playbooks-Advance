@@ -61,7 +61,7 @@ The container setup includes integrated Ollama for model management, persistent 
 ## Step 1. Use NVIDIA Sync to connect to the Spark and open a terminal
 
 > [!TIP]
-> If you haven't already installed NVIDIA Sync, [learn how here.](/spark/connect-to-your-spark/sync)
+> If you haven't already installed NVIDIA Sync, [learn how here.](https://build.nvidia.com/spark/connect-to-your-spark/sync)
 
 From your laptop:
 
@@ -340,7 +340,7 @@ inference through the web interface.
 
 Try downloading different models from the Ollama library at https://ollama.com/library.
 
-You can try this [set up with NVIDIA Sync](/spark/open-webui/sync) so that you can monitor GPU and memory usage through the DGX Dashboard as you try different models.
+You can try this [set up with NVIDIA Sync](https://build.nvidia.com/spark/open-webui/sync) so that you can monitor GPU and memory usage through the DGX Dashboard as you try different models.
 
 If Open WebUI reports an update is available, you can update the container image by running:
 
