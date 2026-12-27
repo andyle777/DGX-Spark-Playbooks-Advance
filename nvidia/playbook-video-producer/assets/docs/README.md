@@ -3,7 +3,7 @@
 - [Installation](reviewer-installation.md): prerequisites, setup, verification, and current limits.
 - [Installation, symlink route (draft)](reviewer-installation-symlink-route.md): optional alternative that installs into your current Hermes profile.
 - [Reviewer tools](../review-tools/README.md): verify an install, and remove Video Producer (or Hermes and Ollama too). Not part of installation.
-- [Hermes operation](../../overview.md): preparation, search, and export.
+- [Hermes operation](../../README.md): preparation, search, and export.
 - [Configuration and outputs](configuration.md): local settings and saved files.
 - [Development](development.md): architecture, tool changes, and regression checks.
 - [Skill catalog](../skills/README.md): recipes and generated tool skills registered by the Hermes plugin.
