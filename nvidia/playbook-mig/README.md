@@ -60,7 +60,7 @@ Use the matrix below to confirm your hardware platform, recommended default loca
 
 **Software requirements**
 
-- NVIDIA driver and `nvidia-smi` installed and working: `nvidia-smi`. Use a driver that supports MIG on B300 (see [Troubleshooting](troubleshooting.md) if `nvidia-smi -mig 1` reports that MIG mode is not supported)
+- NVIDIA driver and `nvidia-smi` installed and working: `nvidia-smi`. Use a driver that supports MIG on B300 (see Troubleshooting if `nvidia-smi -mig 1` reports that MIG mode is not supported)
 - Root or sudo access to run `nvidia-smi -mig 1`, `-mig 0`, and `nvidia-smi mig -cgi ... -C`
 - For containers/Kubernetes: nvidia-container-toolkit and MIG support as described in the [MIG User Guide](https://docs.nvidia.com/datacenter/tesla/mig-user-guide/)
 
@@ -82,7 +82,7 @@ No local ancillary files are required. All steps use `nvidia-smi` and MIG comman
 
 ## Step 1. Prerequisites and verify B300 GPUs
 
-Ensure your hardware platform has B300 GPUs (GB300), a driver that supports MIG (see [Troubleshooting](troubleshooting.md)), and that `nvidia-smi` is available. You need root or sudo to enable MIG and create instances.
+Ensure your hardware platform has B300 GPUs (GB300), a driver that supports MIG (see Troubleshooting), and that `nvidia-smi` is available. You need root or sudo to enable MIG and create instances.
 
 **Before enabling MIG:** All GPU processes must be stopped. Desktop environments (for example, GNOME, Xwayland), NVIDIA services (for example, nvsm_core, nvidia-pe, nv-hostengine), or workloads like vLLM can hold the GPU and cause "In use by another client" when you run MIG commands. Check what is using the GPUs:
 
@@ -271,7 +271,7 @@ nvidia-smi -q | grep -A2 "MIG Mode"
 
 Expected output should show `Current: Disabled` for each GPU.
 
-On hardware platforms with NVLink/NVSwitch fabric, ensure **Fabric Manager** is running after disabling MIG so NVLinks and NVSwitch fabric are re-initialized (see [Troubleshooting](troubleshooting.md)).
+On hardware platforms with NVLink/NVSwitch fabric, ensure **Fabric Manager** is running after disabling MIG so NVLinks and NVSwitch fabric are re-initialized (see Troubleshooting).
 
 ## Troubleshooting
 
