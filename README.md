@@ -9,6 +9,8 @@ Collection of step-by-step playbooks for setting up AI/ML workloads on NVIDIA DG
 
 ## This fork — Advance
 
+The 27 Dec repair snapshot is `0aafe520`: 42 broken relative references were resolved, with reproducible local link checking in [`tools/check_links.py`](tools/check_links.py). The reported zero broken references is a repository-link audit, not proof that every external resource or hardware playbook succeeds.
+
 Fork of [NVIDIA/dgx-spark-playbooks](https://github.com/NVIDIA/dgx-spark-playbooks) (Apache-2.0; upstream credited in full — this section is the fork's only README addition). The Advance delta, 27 Dec 2026:
 
 - **Repaired every broken relative reference in the tree.** An audit of all 378 Markdown files found 42 relative links/images that resolve nowhere in this repository: site-absolute `/spark/...` and bare-domain links that 404 in GitHub rendering, playbook docs pointing at a nonexistent `overview.md`, links to `troubleshooting.md`/`instructions.md` files that exist nowhere in the repo, companion-directory links in cuTile Kernels, and three Reachy Photo Booth image embeds whose files were never in the tree. Each was repointed to its real target where one exists and unlinked or annotated where none does. Re-running the audit now reports **0 broken of 229 relative references checked**.
