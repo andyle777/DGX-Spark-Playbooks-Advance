@@ -8,7 +8,8 @@ anchor fragments on relative links are stripped before the existence
 check. Stdlib only; no POSIX-only assumptions.
 
 Usage: python3 check_links.py [repo_root]
-Exit code: 0 when no broken relative references are found, 1 otherwise.
+Exit codes: 0 when no broken relative references are found, 1 for broken
+references, 2 when the scan root is not a directory.
 """
 
 from __future__ import annotations
@@ -28,6 +29,10 @@ def is_external(target: str) -> bool:
 
 
 def check(root: Path) -> tuple[int, int, list[str]]:
+    # Path.rglob() can return an empty iterator for a missing path or file;
+    # that is an invalid scan target, not an audited tree with zero findings.
+    if not root.is_dir():
+        raise ValueError(f"scan root is not a directory: {root}")
     md_files = sorted(root.rglob("*.md"))
     checked = 0
     broken: list[str] = []
@@ -54,7 +59,11 @@ def check(root: Path) -> tuple[int, int, list[str]]:
 
 def main() -> int:
     root = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path.cwd()
-    files, checked, broken = check(root)
+    try:
+        files, checked, broken = check(root)
+    except ValueError as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 2
     print(f"markdown files scanned: {files}")
     print(f"relative references checked: {checked}")
     print(f"broken: {len(broken)}")
